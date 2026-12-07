@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "localcommerce/hero-banner",
+  "version": "1.0.0",
+  "title": "Bannière principale",
+  "category": "localcommerce",
+  "icon": "cover-image",
+  "description": "Bannière vitrine avec titre, sous-titre, visuel et bouton d'action.",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "lock": true
+  },
+  "attributes": {
+    "title": { "type": "string", "default": "" },
+    "subtitle": { "type": "string", "default": "" },
+    "ctaLabel": { "type": "string", "default": "Découvrir" },
+    "ctaUrl": { "type": "string", "default": "#catalogue" },
+    "imageUrl": { "type": "string", "default": "" }
+  },
+  "textdomain": "localcommerce-manager",
+  "render": "file:./render.php"
+}

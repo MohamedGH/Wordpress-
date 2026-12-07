@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "title": "Atelier Épuré",
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "base", "color": "#FFFFFF", "name": "Fond principal" },
+        { "slug": "surface", "color": "#F8FAFC", "name": "Surface carte" },
+        { "slug": "contrast", "color": "#0F172A", "name": "Texte principal" },
+        { "slug": "muted", "color": "#475569", "name": "Texte secondaire" },
+        { "slug": "primary", "color": "#1E293B", "name": "Accent atelier" },
+        { "slug": "secondary", "color": "#0F766E", "name": "Accent botanique" },
+        { "slug": "border", "color": "#E2E8F0", "name": "Bordure discrète" }
+      ]
+    }
+  }
+}

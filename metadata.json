@@ -1,0 +1,6 @@
+{
+  "name": "LocalCommerce — Éditeur WordPress & Digitalisation Commerces",
+  "description": "Solution professionnelle de digitalisation des commerces de proximité avec thème WordPress FSE, plugin métier LocalCommerce Manager, éditeur visuel Gutenberg natif et démonstrateur multi-métiers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
